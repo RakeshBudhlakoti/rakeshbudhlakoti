@@ -24,7 +24,7 @@ I design and build **scalable enterprise applications, distributed systems, data
 
 - 🏢 Currently **Deputy Manager - Technology & Transformation** at **Deloitte**
 - 🧭 Previously **Lead Consultant** at **Quantela**, leading a cross-functional team of developers, data analysts and testers
-- 🤖 Working on **AI agents, LLMs** and intelligent automation
+- 🔄 Working on the **Ministry project**, focused on **ETL pipelines** and data engineering, **AI agents, LLMs** and intelligent automation
 - 🎓 Master of Computer Applications (MCA), Uttarakhand Technical University
 - 📍 New Delhi, India
 
@@ -82,6 +82,7 @@ I design and build **scalable enterprise applications, distributed systems, data
   <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" title="Git" />
   <img src="https://skillicons.dev/icons?i=githubactions" width="48" height="48" alt="GitHub Actions" title="GitHub Actions" />
   <img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="Postman" title="Postman" />
+  <img src="https://cdn.simpleicons.org/claudecode" width="48" height="48" alt="Claude Code" title="Claude Code" />
 </p>
 
 **Data & AI**
