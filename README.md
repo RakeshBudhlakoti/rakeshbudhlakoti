@@ -41,19 +41,48 @@ I design and build **scalable enterprise applications, distributed systems, data
 
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=py,fastapi,nodejs,express,php,laravel" alt="Python, FastAPI, Node.js, Express, PHP, Laravel" />
+<p>
+  <img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" title="Python" />
+  <img src="https://skillicons.dev/icons?i=fastapi" width="48" height="48" alt="FastAPI" title="FastAPI" />
+  <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" title="Node.js" />
+  <img src="https://skillicons.dev/icons?i=express" width="48" height="48" alt="Express.js" title="Express.js" />
+  <img src="https://skillicons.dev/icons?i=php" width="48" height="48" alt="PHP" title="PHP" />
+  <img src="https://skillicons.dev/icons?i=laravel" width="48" height="48" alt="Laravel" title="Laravel" />
+</p>
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,materialui,bootstrap" alt="React, Next.js, TypeScript, JavaScript, Redux, Tailwind CSS, Material UI, Bootstrap" />
+<p>
+  <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" title="React" />
+  <img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" title="Next.js" />
+  <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" title="TypeScript" />
+  <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" title="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=redux" width="48" height="48" alt="Redux" title="Redux" />
+  <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS" />
+  <img src="https://skillicons.dev/icons?i=materialui" width="48" height="48" alt="Material UI" title="Material UI" />
+  <img src="https://skillicons.dev/icons?i=bootstrap" width="48" height="48" alt="Bootstrap" title="Bootstrap" />
+</p>
 
 **Databases & Messaging**
 
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,rabbitmq" alt="PostgreSQL, MongoDB, MySQL, Redis, RabbitMQ" />
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB" title="MongoDB" />
+  <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" title="MySQL" />
+  <img src="https://skillicons.dev/icons?i=redis" width="48" height="48" alt="Redis" title="Redis" />
+  <img src="https://skillicons.dev/icons?i=rabbitmq" width="48" height="48" alt="RabbitMQ" title="RabbitMQ" />
+</p>
 
 **Cloud, DevOps & Tools**
 
-<img src="https://skillicons.dev/icons?i=aws,docker,linux,git,githubactions,postman" alt="AWS, Docker, Linux, Git, GitHub Actions, Postman" />
+<p>
+  <img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="AWS" title="AWS" />
+  <img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" title="Docker" />
+  <img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" title="Linux" />
+  <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" title="Git" />
+  <img src="https://skillicons.dev/icons?i=githubactions" width="48" height="48" alt="GitHub Actions" title="GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="Postman" title="Postman" />
+</p>
 
 **Data & AI**
 
